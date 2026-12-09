@@ -14,7 +14,8 @@ This modified _SplitLab_ function is also introduced by _StackSplit_
 ([**_Grund 2017_**](https://doi.org/10.1016/j.cageo.2017.04.015)) upon version [v3.0](https://doi.org/10.5281/zenodo.5802051)
 during the installation process.
 
-_No AI tools or agents are used to develope these contents._
+>[!NOTE]
+> * No AI tools or agents are used to develop these contents.
 
 
 ## Citation
